@@ -49,10 +49,10 @@ export default function ControlPanel({ className = '' }: ControlPanelProps) {
 
   return (
     <aside
-      className={`fixed right-4 top-4 z-30 w-80 max-h-[82vh] overflow-y-auto ${className}`}
+      className={`fixed right-4 top-4 z-30 w-80 max-h-[calc(100vh-6rem)] overflow-y-auto rounded-2xl shadow-xl ${className}`}
       aria-label="Product Customization Controls"
     >
-      <Card className="flex flex-col gap-4 bg-white/85 backdrop-blur-md text-neutral-900">
+      <Card className="flex flex-col gap-5 text-slate-900 dark:text-slate-100">
         {/* Product Switcher */}
         <div>
           <h2 className="text-sm font-semibold uppercase tracking-wider text-neutral-500 mb-2">

@@ -45,13 +45,13 @@ export default function Canvas3D({ className, onCaptureReady }: Canvas3DProps) {
 
   return (
     <div
-      className={`r3f-canvas relative h-[70vh] w-full ${className ?? ''}`}
+      className={`r3f-canvas relative h-screen w-full ${className ?? ''}`}
       aria-label="3D Product Canvas"
     >
       <Canvas
         shadows
         dpr={[1, 2]}
-        camera={{ position: [3.2, 2.0, 3.6], fov: 42 }}
+        camera={{ position: [2.8, 1.7, 3.2], fov: 40 }}
         gl={{ preserveDrawingBuffer: true, antialias: true }}
         onCreated={handleCreated}
       >
